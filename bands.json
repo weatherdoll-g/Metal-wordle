@@ -2535,7 +2535,7 @@
     "status": "Active"
   },
   {
-    "name": "fear factory",
+    "name": "FEAR FACTORY",
     "genres": [
       "Industrial Metal"
     ],
@@ -2550,7 +2550,7 @@
     "status": "Active"
   },
   {
-    "name": "finntroll",
+    "name": "FINNTROLL",
     "genres": [
       "Folk Metal"
     ],
@@ -2565,7 +2565,7 @@
     "status": "Active"
   },
   {
-    "name": "fleshcrawl",
+    "name": "FLESHCRAWL",
     "genres": [
       "Death Metal"
     ],
@@ -2580,7 +2580,7 @@
     "status": "Active"
   },
   {
-    "name": "fleshgod apocalypse",
+    "name": "FLESHGOD APOCALYPSE",
     "genres": [
       "Symphonic Death Metal",
       "Technical Death Metal"
@@ -2597,7 +2597,7 @@
     "status": "Active"
   },
   {
-    "name": "flotsam and jetsam",
+    "name": "FLOTSAM & JETSAM",
     "genres": [
       "Thrash Metal"
     ],
@@ -2612,7 +2612,7 @@
     "status": "Active"
   },
   {
-    "name": "forbidden",
+    "name": "FORBIDDEN",
     "genres": [
       "Thrash Metal"
     ],
@@ -2627,7 +2627,7 @@
     "status": "Active"
   },
   {
-    "name": "forced entry",
+    "name": "FORCED ENTRY",
     "genres": [
       "Technical Thrash Metal"
     ],
@@ -2642,7 +2642,7 @@
     "status": "Disbanded"
   },
   {
-    "name": "forteresse",
+    "name": "FORTERESSE",
     "genres": [
       "Atmospheric Black Metal"
     ],
@@ -2657,7 +2657,7 @@
     "status": "Active"
   },
   {
-    "name": "funebrarum",
+    "name": "FUNEBRARUM",
     "genres": [
       "Death Metal"
     ],
@@ -2672,7 +2672,7 @@
     "status": "Active"
   },
   {
-    "name": "funeral mist",
+    "name": "FUNERAL MIST",
     "genres": [
       "Black Metal"
     ],
@@ -2687,7 +2687,7 @@
     "status": "Active"
   },
   {
-    "name": "gamma ray",
+    "name": "GAMMA RAY",
     "genres": [
       "Power Metal"
     ],
@@ -2702,7 +2702,7 @@
     "status": "Active"
   },
   {
-    "name": "gehenna",
+    "name": "GEHENNA",
     "genres": [
       "Black Metal"
     ],
@@ -2717,7 +2717,7 @@
     "status": "Active"
   },
   {
-    "name": "general surgery",
+    "name": "GENERAL SURGERY",
     "genres": [
       "Goregrind"
     ],
@@ -2732,7 +2732,7 @@
     "status": "Active"
   },
   {
-    "name": "godflesh",
+    "name": "GODFLESH",
     "genres": [
       "Industrial Metal"
     ],
@@ -2747,7 +2747,7 @@
     "status": "Active"
   },
   {
-    "name": "gojira",
+    "name": "GOJIRA",
     "genres": [
       "Progressive Metal",
       "Death Metal"
@@ -2766,7 +2766,7 @@
     "status": "Active"
   },
   {
-    "name": "gorgoroth",
+    "name": "GORGOROTH",
     "genres": [
       "Black Metal"
     ],
@@ -2781,7 +2781,7 @@
     "status": "Active"
   },
   {
-    "name": "gorguts",
+    "name": "GORGUTS",
     "genres": [
       "Technical Death Metal",
       "Dissonant Death Metal"
@@ -2797,7 +2797,7 @@
     "status": "Active"
   },
   {
-    "name": "grausamkeit",
+    "name": "GRAUSAMKEIT",
     "genres": [
       "Raw Black Metal"
     ],
@@ -2812,7 +2812,7 @@
     "status": "Disbanded"
   },
   {
-    "name": "grave",
+    "name": "GRAVE",
     "genres": [
       "Death Metal"
     ],
@@ -2827,7 +2827,7 @@
     "status": "Active"
   },
   {
-    "name": "grave digger",
+    "name": "GRAVE DIGGER",
     "genres": [
       "Heavy Metal",
       "Power Metal"
@@ -2844,7 +2844,7 @@
     "status": "Active"
   },
   {
-    "name": "grief",
+    "name": "GRIEF",
     "genres": [
       "Sludge Metal"
     ],
@@ -2854,13 +2854,12 @@
     "active": false,
     "aliases": [],
     "parent_genres": [
-      "Doom Metal",
       "Sludge Metal"
     ],
     "status": "Disbanded"
   },
   {
-    "name": "grim reaper",
+    "name": "GRIM REAPER",
     "genres": [
       "Heavy Metal"
     ],
@@ -2875,7 +2874,7 @@
     "status": "Disbanded"
   },
   {
-    "name": "gris",
+    "name": "GRIS",
     "genres": [
       "Depressive Black Metal"
     ],
@@ -2890,7 +2889,7 @@
     "status": "Active"
   },
   {
-    "name": "gutalax",
+    "name": "GUTALAX",
     "genres": [
       "Goregrind"
     ],
@@ -2905,7 +2904,7 @@
     "status": "Active"
   },
   {
-    "name": "haemorrhage",
+    "name": "HAEMORRHAGE",
     "genres": [
       "Goregrind"
     ],
@@ -2920,7 +2919,7 @@
     "status": "Active"
   },
   {
-    "name": "hammerfall",
+    "name": "HAMMERFALL",
     "genres": [
       "Power Metal"
     ],
@@ -2935,7 +2934,7 @@
     "status": "Active"
   },
   {
-    "name": "heathen",
+    "name": "HEATHEN",
     "genres": [
       "Thrash Metal"
     ],
@@ -2950,7 +2949,7 @@
     "status": "Active"
   },
   {
-    "name": "heavens gate",
+    "name": "HEAVEN'S GATE",
     "genres": [
       "Power Metal"
     ],
@@ -2965,7 +2964,7 @@
     "status": "Disbanded"
   },
   {
-    "name": "heavy load",
+    "name": "HEAVY LOAD",
     "genres": [
       "Heavy Metal"
     ],
@@ -2980,7 +2979,7 @@
     "status": "Active"
   },
   {
-    "name": "hellhammer",
+    "name": "HELLHAMMER",
     "genres": [
       "Blackened Thrash Metal"
     ],
@@ -2996,7 +2995,7 @@
     "status": "Disbanded"
   },
   {
-    "name": "helloween",
+    "name": "HELLOWEEN",
     "genres": [
       "Power Metal"
     ],
@@ -3011,7 +3010,7 @@
     "status": "Active"
   },
   {
-    "name": "high on fire",
+    "name": "HIGH ON FIRE",
     "genres": [
       "Stoner Metal",
       "Sludge Metal"
@@ -3022,13 +3021,12 @@
     "active": true,
     "aliases": [],
     "parent_genres": [
-      "Doom Metal",
-      "Sludge Metal"
+      "Doom Metal"
     ],
     "status": "Active"
   },
   {
-    "name": "holy moses",
+    "name": "HOLY MOSES",
     "genres": [
       "Thrash Metal"
     ],
@@ -3043,7 +3041,7 @@
     "status": "Active"
   },
   {
-    "name": "hoplites",
+    "name": "HOPLITES (ὉΠΛΊΤΗΣ)",
     "genres": [
       "Avant-Garde Black Metal"
     ],
@@ -3059,7 +3057,7 @@
     "status": "Active"
   },
   {
-    "name": "horna",
+    "name": "HORNA",
     "genres": [
       "Black Metal"
     ],
@@ -3074,7 +3072,7 @@
     "status": "Active"
   },
   {
-    "name": "iced earth",
+    "name": "ICED EARTH",
     "genres": [
       "Heavy Metal",
       "Power Metal"
@@ -3091,7 +3089,7 @@
     "status": "Disbanded"
   },
   {
-    "name": "immolation",
+    "name": "IMMOLATION",
     "genres": [
       "Death Metal"
     ],
@@ -3106,7 +3104,7 @@
     "status": "Active"
   },
   {
-    "name": "immortal",
+    "name": "IMMORTAL",
     "genres": [
       "Black Metal"
     ],
@@ -3121,7 +3119,7 @@
     "status": "Active"
   },
   {
-    "name": "impaled nazarene",
+    "name": "IMPALED NAZERENE",
     "genres": [
       "Black Metal",
       "Grindcore"
@@ -3138,7 +3136,7 @@
     "status": "Active"
   },
   {
-    "name": "imprecation",
+    "name": "IMPRECATION",
     "genres": [
       "Death Metal"
     ],
@@ -3153,7 +3151,7 @@
     "status": "Active"
   },
   {
-    "name": "in flames",
+    "name": "IN FLAMES",
     "genres": [
       "Melodic Death Metal"
     ],
@@ -3168,7 +3166,7 @@
     "status": "Active"
   },
   {
-    "name": "incantation",
+    "name": "INCANTATION",
     "genres": [
       "Death Metal"
     ],
@@ -3183,7 +3181,7 @@
     "status": "Active"
   },
   {
-    "name": "indian",
+    "name": "INDIAN",
     "genres": [
       "Sludge Metal"
     ],
@@ -3193,13 +3191,12 @@
     "active": false,
     "aliases": [],
     "parent_genres": [
-      "Doom Metal",
-      "Sludge Metal"
+      "Doom Metal"
     ],
     "status": "Disbanded"
   },
   {
-    "name": "infernal majesty",
+    "name": "INFERNAL MAJESTY",
     "genres": [
       "Thrash Metal"
     ],
@@ -3214,7 +3211,7 @@
     "status": "Active"
   },
   {
-    "name": "iniquity",
+    "name": "INIQUITY",
     "genres": [
       "Technical Death Metal"
     ],
@@ -3229,7 +3226,7 @@
     "status": "Disbanded"
   },
   {
-    "name": "inquisition",
+    "name": "INQUISITION",
     "genres": [
       "Black Metal"
     ],
@@ -3244,7 +3241,7 @@
     "status": "Active"
   },
   {
-    "name": "insect warfare",
+    "name": "INSECT WARFARE",
     "genres": [
       "Grindcore"
     ],
@@ -3259,7 +3256,7 @@
     "status": "Disbanded"
   },
   {
-    "name": "internal bleeding",
+    "name": "INTERNAL BLEEDING",
     "genres": [
       "Brutal Death Metal"
     ],
@@ -3274,7 +3271,7 @@
     "status": "Active"
   },
   {
-    "name": "internal rot",
+    "name": "INTERNAL ROT",
     "genres": [
       "Grindcore"
     ],
@@ -3289,7 +3286,7 @@
     "status": "Active"
   },
   {
-    "name": "intestine baalism",
+    "name": "INTESTINE BAALISM",
     "genres": [
       "Melodic Death Metal"
     ],
@@ -3304,7 +3301,7 @@
     "status": "Active"
   },
   {
-    "name": "intronaut",
+    "name": "INTRONAUT",
     "genres": [
       "Progressive Metal",
       "Post-Metal"
